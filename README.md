@@ -1,7 +1,3 @@
-## Hi there 👋
+## Olá, me chamo Lucas Moura 
 
-
-<div align="center">
-  <a href="https://github.com/LucasMOF">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LucasMOF&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-</div>
+Sou Estudante de Sistemas de Informção e estou estudando para se tornar um futuro desevolvedor backe-end
