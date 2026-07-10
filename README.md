@@ -1,8 +1,8 @@
 # Olá! 👋 Sou o Lucas Moura
 
-### Desenvolvedor Back-End | Java & Spring Boot
+### Desenvolvedor Back-End
 
-Sou estudante do 4º período de Sistemas de Informação (UFERSA) e atualmente atuo como **Desenvolvedor Back-End na Turing** (Empresa Júnior de TI). Também trabalho como **bolsista de desenvolvimento** em uma plataforma de mapeamento de TCCs do RN, onde lido com arquitetura de dados e serviços em nuvem.
+Focado em desenvolvimento Backend com Java, Spring Boot e serviços de banco de dados/cloud. Minha trajetória na tecnologia começou no curso técnico em Informática e avançou para o Bacharelado em Sistemas de Informação (atualmente no 4º período), motivado pelo fascínio por lógica estrutural, modelagem de dados e arquitetura de sistemas.
 
 Tenho paixão por resolver problemas através da lógica, construir APIs RESTful escaláveis e aplicar boas práticas de código para garantir sistemas robustos e eficientes.
 
